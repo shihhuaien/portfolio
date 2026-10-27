@@ -8,7 +8,7 @@ export const navItems = [
 export const gridItems = [
     {
         id: 1,
-        title: "I emphasize user experience and encourage open communication",
+        title: "I care deeply about user experience and thrive on open, cross-functional teamwork",
         description: "",
         className: "lg:col-span-3 md:col-span-6 md:row-span-4 lg:min-h-[60vh]",
         imgClassName: "w-full h-full",
@@ -49,8 +49,8 @@ export const gridItems = [
 
     {
         id: 5,
-        title: "currently building full-stack web & mobile applications",
-        description: "Status update",
+        title: "Open to full-time software engineering roles",
+        description: "Currently",
         className: "md:col-span-3 md:row-span-2",
         imgClassName: "absolute right-0 bottom-0 md:w-96 w-60",
         titleClassName: "justify-center md:justify-start lg:justify-center",
@@ -72,8 +72,8 @@ export const gridItems = [
 export const projects = [
     {
         id: 1,
-        title: "Powerful job tracking tool",
-        des: "Full-stack job SaaS with integrated payments, AI, and encryption. Independently designed and deployed.",
+        title: "Job Tracking App",
+        des: "Personal project: a full-stack job tracker with payments, AI features, and encryption, built and deployed end to end.",
         img: "/p5.svg",
         iconLists: ["/next.svg", "/tail.svg", "/ts.svg", "/app.svg"],
         link: "https://offery.thdg.site/en/",
@@ -81,7 +81,7 @@ export const projects = [
     {
         id: 2,
         title: "WedSnap - Wedding Photo Sharing App",
-        des: "Couples generate QR codes for guests to upload wedding photos, displayed live on the venue screen.",
+        des: "Side project: couples generate QR codes for guests to upload wedding photos, displayed live on the venue screen.",
         img: "/p-wedsnap.png",
         iconLists: ["/next.svg", "/tail.svg", "/ts.svg", "/re.svg"],
         link: "https://wedsnap.thdg.site/",

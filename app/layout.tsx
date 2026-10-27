@@ -7,8 +7,8 @@ import { ThemeProvider } from "./provider";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Tim's Portfolio",
-  description: "a full-stack web & mobile app developer's portfolio",
+  title: "Tim Shih | Full-Stack Engineer",
+  description: "Portfolio of Huai-En (Tim) Shih, a full-stack web & mobile engineer open to full-time roles.",
 };
 
 export default function RootLayout({

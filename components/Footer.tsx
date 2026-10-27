@@ -19,7 +19,7 @@ const Footer = () => {
                 </p>
                 <a href="/Resume_TimShih.pdf" download="Resume_TimShih.pdf">
                     <MagicButton
-                        title="Let's get in touch"
+                        title="Download my resume"
                         icon={<FaLocationArrow />}
                         position="right"
                     />

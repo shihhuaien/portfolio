@@ -33,16 +33,16 @@ const Hero = () => {
 
                 <div className="max-w-[89vw] md:max-w-2xl lg:max-w-[60vw] flex flex-col items-center justify-center">
                     <p className="uppercase tracking-widest text-xs text-center text-blue-100 max-w-80">
-                        Full-Stack Web & Mobile App Engineer based in Burnaby, BC
+                        Full-Stack Web & Mobile Engineer · Burnaby, BC · Open to full-time roles
                     </p>
 
                     <TextGenerateEffect
-                        words="Building scalable web platforms and mobile apps for clients worldwide."
+                        words="Turning product ideas into reliable, user-friendly web & mobile apps."
                         className="text-center text-[40px] md:text-5xl lg:text-6xl"
                     />
 
                     <p className="text-center md:tracking-wider mb-4 text-sm md:text-lg lg:text-2xl">
-                        Hi! I&apos;m Huai-En Shih (Tim), a full-stack web & mobile app developer based in Burnaby, BC. I help businesses build high-quality web platforms and mobile applications.
+                        Hi! I&apos;m Huai-En Shih (Tim), a full-stack engineer with a background in product and project management. I&apos;m looking to join a team where I can build high-quality web and mobile products end to end.
                     </p>
 
 
