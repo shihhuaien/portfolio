@@ -76,7 +76,7 @@ export const projects = [
         des: "Personal project: a full-stack job tracker with payments, AI features, and encryption, built and deployed end to end.",
         img: "/p5.svg",
         iconLists: ["/next.svg", "/tail.svg", "/ts.svg", "/app.svg"],
-        link: "https://offery.thdg.site/en/",
+        link: "https://offery.thdg.online/en/",
     },
     {
         id: 2,
@@ -84,7 +84,7 @@ export const projects = [
         des: "Side project: couples generate QR codes for guests to upload wedding photos, displayed live on the venue screen.",
         img: "/p-wedsnap.png",
         iconLists: ["/next.svg", "/tail.svg", "/ts.svg", "/re.svg"],
-        link: "https://wedsnap.thdg.site/",
+        link: "https://wedsnap.thdg.online/",
     },
     {
         id: 3,
